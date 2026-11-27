@@ -1,0 +1,206 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main heading and logo */
+.main-header {
+    background-color: #2c7865;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.main-header img {
+    display: block;
+    margin: 0 auto 10px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.main-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Main content layout */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #2c7865;
+    margin-bottom: 20px;
+}
+
+/* Add Expense Form */
+.add-expense-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Descendant selector */
+.add-expense-section label {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Advanced CSS selector: focus state */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2c7865;
+    box-shadow: 0 0 5px rgba(44, 120, 101, 0.3);
+}
+
+/* Advanced CSS selector: direct child */
+.add-expense-section > form {
+    max-width: 600px;
+}
+
+/* Add Expense Button */
+button {
+    background-color: #2c7865;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 15px;
+
+    /* Interactive cursor */
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #205c4d;
+}
+
+/* Expense Table */
+.expenses-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+/* Descendant selector */
+.expenses-section th,
+.expenses-section td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Colored table header */
+.expenses-section thead {
+    background-color: #2c7865;
+    color: white;
+}
+
+/* Advanced CSS selector: positional pseudo-class */
+.expenses-section tbody tr:nth-child(even) {
+    background-color: #eaf3f0;
+}
+
+/* Advanced CSS selector: hover pseudo-class */
+.expenses-section tbody tr:hover {
+    background-color: #d1e7dd;
+}
+
+/* Advanced CSS selector: negation pseudo-class */
+input:not([type="date"]) {
+    background-color: #fcfcfc;
+}
+
+/* Instructions section */
+.instructions-section details {
+    padding: 10px;
+}
+
+.instructions-section summary {
+    color: #2c7865;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.instructions-section p {
+    margin-top: 15px;
+}
+
+/* Video section */
+.video-section {
+    text-align: center;
+}
+
+.video-section iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #2c7865;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+    main {
+        padding: 0 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .main-header h1 {
+        font-size: 24px;
+    }
+
+    .expenses-section th,
+    .expenses-section td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .expenses-section table {
+        font-size: 12px;
+    }
+}
+
+ 
